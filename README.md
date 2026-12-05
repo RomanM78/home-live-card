@@ -6,9 +6,11 @@ energy and security views. Built for wall tablets and phones.
 
 > Status: early preview (v0.9). English and German; the language follows your Home Assistant profile.
 
-![Demo](docs/demo.gif)
+![Demo: liquid palette with glass drops](docs/liquid-demo.gif)
 
 ![Overview](docs/overview.webp)
+
+![Demo: default palette](docs/demo.gif)
 
 Second colour scheme, `palette: graphite`:
 
